@@ -1,0 +1,2 @@
+# SMART-CAMPUS-HEALTH-SAFETY-SYSTEM
+This is the SMART CAMPUS HEALTH &amp; SAFETY SYSTEM project of C++ using OOPs and DSA concept 
